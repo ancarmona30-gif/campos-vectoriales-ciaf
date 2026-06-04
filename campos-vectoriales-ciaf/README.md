@@ -4,8 +4,7 @@ Universidad CIAF · Pereira, Risaralda · 2026
 Prof. Aimer A. Rivas Montoya · Ingeniería en Desarrollo de Software
 
 Integrantes
-NombreID[Tu nombre aquí][Tu ID][Compañero/a][ID]
-Grupo: [Número de grupo]
+NombreID[Andersson carmona Munera][1088258559]
 
 Descripción
 Motor de cálculo vectorial en Python que resuelve y valida numéricamente tres problemas clásicos de cálculo multivariado: Teorema de Green, Campo Conservativo y Teorema de Stokes. El proyecto combina cálculo analítico a mano con verificación computacional y visualizaciones interactivas.
