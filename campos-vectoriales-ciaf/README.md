@@ -1,4 +1,4 @@
-Campos Vectoriales Vivos 🧮
+Campos Vectoriales Vivos 
 Proyecto Integrador Final — Cálculo Multivariado
 Universidad CIAF · Pereira, Risaralda · 2026
 Prof. Aimer A. Rivas Montoya · Ingeniería en Desarrollo de Software
@@ -112,5 +112,3 @@ Green → motores de fluidos 2D (circulación en Unity/Unreal)
 Conservativo → sistemas de partículas: gravedad, resortes, fuerzas eléctricas
 Stokes → integrales de superficie en rendering 3D y cálculo de flujo magnético
 
-
-Universidad CIAF — Pereira, Risaralda, Colombia — 2026
